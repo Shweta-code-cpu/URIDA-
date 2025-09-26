@@ -1,4 +1,4 @@
-window.BASE_URL_All = "http://192.168.107.137";
+window.BASE_URL_All = "http://192.168.107.10";
 
 // const API_BASE_URL = 'http://192.168.106.130:8060/api/auth';
 
